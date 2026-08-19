@@ -1,0 +1,690 @@
+.communication-page {
+  min-height: 100vh;
+  background: #080b12;
+  color: white;
+}
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+.communication-navbar {
+  height: 78px;
+  padding: 0 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #252a35;
+}
+
+.communication-logo {
+  font-size: 24px;
+  font-weight: 800;
+}
+
+.communication-logo span {
+  color: #7c5cff;
+}
+
+.communication-back {
+  padding: 10px 17px;
+  border: 1px solid #303644;
+  border-radius: 8px;
+  background: transparent;
+  color: #b7becb;
+  cursor: pointer;
+}
+
+.communication-back:hover {
+  border-color: #7c5cff;
+  color: white;
+}
+
+
+/* =========================
+   MAIN
+========================= */
+
+.communication-container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 60px auto;
+}
+
+
+/* =========================
+   HEADING
+========================= */
+
+.communication-heading {
+  max-width: 700px;
+  margin-bottom: 40px;
+}
+
+.communication-badge {
+  display: inline-block;
+  padding: 7px 13px;
+  border-radius: 20px;
+  background: rgba(124, 92, 255, 0.12);
+  color: #a895ff;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  margin-bottom: 20px;
+}
+
+.communication-heading h1 {
+  font-size: 48px;
+  line-height: 1;
+  letter-spacing: -2px;
+  margin-bottom: 18px;
+}
+
+.communication-heading h1 span {
+  color: #8c72ff;
+}
+
+.communication-heading p {
+  color: #858d9d;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+
+/* =========================
+   CAMERA + SCORE
+========================= */
+
+.communication-grid {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  gap: 20px;
+}
+
+
+/* =========================
+   CARDS
+========================= */
+
+.camera-card,
+.communication-score-card {
+  padding: 25px;
+  border: 1px solid #292e3a;
+  border-radius: 16px;
+  background: #11151e;
+}
+
+
+/* =========================
+   CAMERA HEADER
+========================= */
+
+.camera-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.camera-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #aeb5c1;
+  font-size: 12px;
+}
+
+.camera-status {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #72e0a0;
+}
+
+.camera-status.listening {
+  animation: pulse 1s infinite;
+}
+
+.camera-ready {
+  color: #72e0a0;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+
+/* =========================
+   CAMERA
+========================= */
+
+.camera-area {
+  width: 100%;
+  height: 360px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border: 1px solid #252a35;
+  border-radius: 12px;
+  background:
+    radial-gradient(
+      circle at center,
+      rgba(124, 92, 255, 0.15),
+      transparent 50%
+    ),
+    #080b12;
+}
+
+
+/* LIVE VIDEO */
+
+.camera-video {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+
+  /* Mirror camera */
+  transform: scaleX(-1);
+}
+
+
+/* CAMERA PLACEHOLDER */
+
+.camera-placeholder {
+  max-width: 300px;
+  padding: 20px;
+  text-align: center;
+}
+
+.camera-icon {
+  width: 65px;
+  height: 65px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  background: rgba(124, 92, 255, 0.13);
+  color: #9a84ff;
+  font-size: 28px;
+}
+
+.camera-placeholder h2 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.camera-placeholder p {
+  color: #777f90;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+
+/* ERROR */
+
+.camera-error {
+  margin-top: 10px;
+  padding: 11px;
+  border-radius: 7px;
+  background: rgba(255, 80, 80, 0.1);
+  border: 1px solid rgba(255, 80, 80, 0.2);
+  color: #ff8585;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+
+/* START BUTTON */
+
+.start-practice {
+  width: 100%;
+  margin-top: 18px;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  background: #7c5cff;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.start-practice:hover {
+  background: #6d4ff0;
+}
+
+
+/* =========================
+   SCORE CARD
+========================= */
+
+.score-card-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.score-card-heading > span {
+  color: #7c8494;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+}
+
+.score-card-heading small {
+  color: #72e0a0;
+  font-size: 8px;
+  font-weight: 800;
+}
+
+
+/* =========================
+   TRANSCRIPT
+========================= */
+
+.transcript-box {
+  min-height: 125px;
+  max-height: 160px;
+  overflow-y: auto;
+  margin-top: 18px;
+  padding: 15px;
+  border: 1px solid #252a35;
+  border-radius: 10px;
+  background: #080b12;
+}
+
+.transcript-box p {
+  margin: 0;
+  color: #d8dce5;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.transcript-placeholder {
+  color: #626a79 !important;
+}
+
+.interim {
+  color: #777f90;
+}
+
+
+/* =========================
+   DIVIDER
+========================= */
+
+.score-divider {
+  width: 100%;
+  height: 1px;
+  margin: 25px 0;
+  background: #292e3a;
+}
+
+
+/* =========================
+   SCORE
+========================= */
+
+.big-score {
+  margin: 18px 0 25px;
+  font-size: 55px;
+  font-weight: 800;
+}
+
+.big-score span {
+  color: #777f90;
+  font-size: 18px;
+}
+
+
+/* =========================
+   ANALYSIS
+========================= */
+
+.analysis-item {
+  margin-bottom: 20px;
+}
+
+.analysis-item-top {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  color: #b5bbc7;
+  font-size: 12px;
+}
+
+.analysis-item-top strong {
+  color: white;
+}
+
+.analysis-progress {
+  height: 6px;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #292e3a;
+}
+
+.analysis-progress div {
+  height: 100%;
+  border-radius: inherit;
+  background: #7c5cff;
+}
+
+
+/* =========================
+   LIVE SPEECH
+========================= */
+
+.spoken-section {
+  margin-top: 20px;
+  padding: 28px;
+  border: 1px solid #292e3a;
+  border-radius: 16px;
+  background: #11151e;
+}
+
+.spoken-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.spoken-header > div:first-child > span {
+  color: #7c8494;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+}
+
+.spoken-header h2 {
+  margin-top: 7px;
+  font-size: 20px;
+}
+
+.listening-indicator {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #72e0a0;
+  font-size: 11px;
+}
+
+.listening-indicator span {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #72e0a0;
+  animation: pulse 1s infinite;
+}
+
+.spoken-text {
+  min-height: 100px;
+  margin-top: 20px;
+  padding: 20px;
+  border: 1px solid #252a35;
+  border-radius: 10px;
+  background: #080b12;
+  color: #d8dce5;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.spoken-placeholder {
+  color: #626a79;
+}
+
+.interim-large {
+  color: #777f90;
+}
+
+
+/* =========================
+   BETTER WORD FRAMING
+========================= */
+
+.framing-section {
+  margin-top: 20px;
+  padding: 28px;
+  border: 1px solid #292e3a;
+  border-radius: 16px;
+  background: #11151e;
+}
+
+.framing-header > span {
+  color: #7c8494;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+}
+
+.framing-header h2 {
+  margin-top: 7px;
+  font-size: 22px;
+}
+
+.framing-result {
+  margin-top: 25px;
+}
+
+
+/* ORIGINAL SENTENCE */
+
+.original-sentence {
+  padding: 18px;
+  border: 1px solid #252a35;
+  border-radius: 10px;
+  background: #080b12;
+}
+
+.original-sentence span {
+  color: #858d9d;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.original-sentence p {
+  margin-top: 10px;
+  color: #d8dce5;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+
+/* ARROW */
+
+.arrow {
+  padding: 12px;
+  text-align: center;
+  color: #7c5cff;
+  font-size: 22px;
+}
+
+
+/* BETTER SENTENCE */
+
+.better-sentence {
+  padding: 18px;
+  border: 1px solid rgba(114, 224, 160, 0.25);
+  border-radius: 10px;
+  background: rgba(114, 224, 160, 0.05);
+}
+
+.better-sentence span {
+  color: #72e0a0;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.better-sentence p {
+  margin-top: 10px;
+  color: #e2f8ea;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+
+/* EXPLANATION */
+
+.framing-explanation {
+  margin-top: 15px;
+  padding: 15px;
+  border-radius: 9px;
+  background: rgba(124, 92, 255, 0.08);
+}
+
+.framing-explanation strong {
+  color: #a895ff;
+  font-size: 12px;
+}
+
+.framing-explanation p {
+  margin-top: 6px;
+  color: #858d9d;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+
+/* EMPTY FRAMING */
+
+.framing-empty {
+  margin-top: 20px;
+  padding: 25px;
+  text-align: center;
+  border: 1px dashed #303644;
+  border-radius: 10px;
+  color: #626a79;
+  font-size: 12px;
+}
+
+.framing-empty strong {
+  color: #a895ff;
+}
+
+
+/* =========================
+   AI FEEDBACK
+========================= */
+
+.feedback-section {
+  margin-top: 20px;
+  padding: 28px;
+  border: 1px solid #292e3a;
+  border-radius: 16px;
+  background: #11151e;
+}
+
+.feedback-heading > span {
+  color: #7c8494;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+}
+
+.feedback-heading h2 {
+  margin-top: 7px;
+  font-size: 22px;
+}
+
+.feedback-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.feedback-card {
+  display: flex;
+  gap: 13px;
+  padding: 18px;
+  border-radius: 10px;
+  background: #171c27;
+}
+
+.feedback-icon {
+  width: 32px;
+  height: 32px;
+  min-width: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 7px;
+  background: rgba(124, 92, 255, 0.14);
+  color: #9a84ff;
+}
+
+.feedback-card h3 {
+  margin-bottom: 7px;
+  font-size: 13px;
+}
+
+.feedback-card p {
+  color: #777f90;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+
+/* =========================
+   ANIMATION
+========================= */
+
+@keyframes pulse {
+  0% {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  50% {
+    opacity: 0.35;
+    transform: scale(0.8);
+  }
+
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 850px) {
+
+  .communication-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .feedback-grid {
+    grid-template-columns: 1fr;
+  }
+
+}
+
+@media (max-width: 550px) {
+
+  .communication-container {
+    width: 92%;
+    margin: 40px auto;
+  }
+
+  .communication-heading h1 {
+    font-size: 38px;
+  }
+
+  .camera-area {
+    height: 280px;
+  }
+
+  .spoken-header {
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+}

@@ -1,0 +1,167 @@
+.assessment-page {
+  min-height: 100vh;
+  background: #080b12;
+  color: white;
+}
+
+.assessment-header {
+  height: 78px;
+  padding: 0 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #252a35;
+}
+
+.assessment-logo {
+  font-size: 24px;
+  font-weight: 800;
+}
+
+.assessment-logo span {
+  color: #7c5cff;
+}
+
+.progress-text {
+  color: #8e96a6;
+  font-size: 14px;
+}
+
+.assessment-container {
+  width: 90%;
+  max-width: 850px;
+  margin: 70px auto;
+}
+
+.progress-bar {
+  height: 5px;
+  background: #252a35;
+  border-radius: 10px;
+  margin-bottom: 35px;
+  overflow: hidden;
+}
+
+.progress-value {
+  height: 100%;
+  background: #7c5cff;
+  transition: width 0.3s ease;
+}
+
+.question-card {
+  background: #11151e;
+  border: 1px solid #292e3a;
+  border-radius: 20px;
+  padding: 50px;
+}
+
+.question-number {
+  color: #7c5cff;
+  font-size: 14px;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.question-card h1 {
+  font-size: 34px;
+  line-height: 1.2;
+  margin-bottom: 12px;
+}
+
+.question-subtitle {
+  color: #818998;
+  margin-bottom: 35px;
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.option {
+  width: 100%;
+  padding: 18px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  text-align: left;
+  background: #171c27;
+  border: 1px solid #292e3a;
+  color: #dce0e8;
+  border-radius: 10px;
+  font-size: 15px;
+  transition: 0.2s;
+}
+
+.option:hover {
+  border-color: #7c5cff;
+}
+
+.option.selected {
+  background: rgba(124, 92, 255, 0.12);
+  border-color: #7c5cff;
+}
+
+.option-number {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 7px;
+  background: #252a35;
+  color: #aeb4c2;
+  font-weight: 700;
+}
+
+.option.selected .option-number {
+  background: #7c5cff;
+  color: white;
+}
+
+.check {
+  margin-left: auto;
+  color: #7c5cff;
+  font-size: 18px;
+}
+
+.assessment-actions {
+  margin-top: 35px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.back-button,
+.next-button {
+  padding: 13px 20px;
+  border-radius: 8px;
+  font-weight: 700;
+}
+
+.back-button {
+  background: transparent;
+  border: 1px solid #303644;
+  color: #9da5b5;
+}
+
+.back-button:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.next-button {
+  background: #7c5cff;
+  border: none;
+  color: white;
+}
+
+@media (max-width: 600px) {
+  .question-card {
+    padding: 30px 20px;
+  }
+
+  .question-card h1 {
+    font-size: 26px;
+  }
+}
